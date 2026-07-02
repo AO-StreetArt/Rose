@@ -12,7 +12,7 @@ scikit-learn>=1.0.0
 redis>=4.5.0
 
 # Texture generation deps (SDXL + ControlNet via diffusers)
-diffusers>=0.27.0,<0.28.0
+diffusers>=0.38.0,<0.39.0
 accelerate>=0.21.0
 safetensors>=0.4.0
 huggingface_hub>=0.20.0

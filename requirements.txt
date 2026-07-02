@@ -2,7 +2,7 @@ pytest
 matplotlib
 torchvision
 tensorflow>=2.0.0
-torch>=1.9.0
+torch>=2.12.1
 # Vision backbone used by transformers depth models
 timm>=0.9.0
 # Bumped for diffusers/SDXL compatibility (pin <5 until diffusers updates FLAX constant usage)
@@ -19,7 +19,7 @@ PyOpenSSL>=23.0.0
 gunicorn>=21.2.0
 
 # Texture generation deps (SDXL + ControlNet via diffusers)
-diffusers>=0.27.0,<0.28.0
+diffusers>=0.38.0,<0.39.0
 accelerate>=0.21.0
 safetensors>=0.4.0
 huggingface_hub>=0.20.0
